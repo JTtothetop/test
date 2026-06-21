@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>空间详情 - 东门街道社区服务中心</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html#home" aria-label="返回首页">
+        <span class="brand-emblem">东</span>
+        <span>
+          <strong>东门街道社区服务中心</strong>
+          <small>空间详情介绍</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html#home">首页</a>
+        <a href="index.html#about">中心简介</a>
+        <a href="index.html#spaces">空间介绍</a>
+        <a href="index.html#activities">活动展示</a>
+        <a href="index.html#booking">预约服务</a>
+        <a href="index.html#contact">联系我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="detail-page">
+    <section class="detail-hero">
+      <div class="container detail-hero-inner">
+        <div>
+          <a class="back-link" href="index.html#spaces">返回空间介绍</a>
+          <p class="eyebrow">空间详情</p>
+          <h1 id="spaceTitle">空间详情</h1>
+          <p id="spaceIntro" class="detail-intro"></p>
+          <div class="detail-actions">
+            <a class="btn btn-primary" href="index.html#booking" id="bookingLink">预约该空间</a>
+            <a class="btn btn-secondary" href="#spaceVideoSection">观看视频</a>
+          </div>
+        </div>
+        <aside class="detail-meta" aria-label="空间基本信息">
+          <dl>
+            <div>
+              <dt>预约状态</dt>
+              <dd id="spaceStatus"></dd>
+            </div>
+            <div>
+              <dt>适用场景</dt>
+              <dd id="spaceScenes"></dd>
+            </div>
+            <div>
+              <dt>位置提示</dt>
+              <dd id="spaceLocation"></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container detail-layout">
+        <article class="detail-main">
+          <div class="section-heading compact-heading">
+            <p class="eyebrow">空间介绍</p>
+            <h2>功能与服务说明</h2>
+          </div>
+          <p id="spaceDescription"></p>
+          <ul class="detail-list" id="spaceHighlights"></ul>
+        </article>
+        <aside class="detail-side">
+          <h2>预约须知</h2>
+          <ul id="bookingNotes"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading compact-heading">
+          <p class="eyebrow">图片展示</p>
+          <h2>空间环境与平面位置</h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section id="spaceVideoSection" class="section section-light">
+      <div class="container video-layout">
+        <div>
+          <div class="section-heading compact-heading">
+            <p class="eyebrow">视频介绍</p>
+            <h2>空间视频播放区</h2>
+            <p>当前为视频区域占位，后续将真实视频文件放入指定目录后，可直接通过播放器观看。</p>
+          </div>
+          <div class="video-frame">
+            <video id="spaceVideo" controls preload="metadata" poster="" aria-label="空间介绍视频">
+              您的浏览器不支持视频播放。
+            </video>
+            <p id="videoHint"></p>
+          </div>
+        </div>
+        <aside class="video-info">
+          <h2>视频内容建议</h2>
+          <p id="videoSummary"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading compact-heading">
+          <p class="eyebrow">过往活动</p>
+          <h2>该空间曾承载的活动</h2>
+        </div>
+        <div class="past-activity-grid" id="pastActivityGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 东门街道社区服务中心 · 空间展示与预约服务</p>
+  </footer>
+
+  <script src="space-detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>东门街道社区服务中心</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-emblem">东</span>
+        <span>
+          <strong>东门街道社区服务中心</strong>
+          <small>社区展示与预约服务平台</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#about">中心简介</a>
+        <a href="#spaces">空间介绍</a>
+        <a href="#activities">活动展示</a>
+        <a href="#booking">预约服务</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content">
+        <p class="eyebrow">东门历史文化街区 · 居民共享空间</p>
+        <h1>东门街道社区服务中心</h1>
+        <p class="hero-subtitle">集社区服务、活动展示、空间预约、居民互动于一体的综合服务平台</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spaces">查看空间</a>
+          <a class="btn btn-secondary" href="#booking">立即预约</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="服务中心概况">
+        <div>
+          <strong>760㎡</strong>
+          <span>综合服务空间</span>
+        </div>
+        <div>
+          <strong>14个</strong>
+          <span>功能空间</span>
+        </div>
+        <div>
+          <strong>24小时</strong>
+          <span>暖心驿站</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">中心简介</p>
+          <h2>服务居民、凝聚邻里、活化古街</h2>
+          <p>东门街道社区服务中心面向社区居民、青年群体和街区商户，提供政务便民、党群活动、文化交流、空间共享和活动报名等服务。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">服</span>
+            <h3>社区服务</h3>
+            <p>提供社区事务咨询、便民服务引导和日常居民接待。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">党</span>
+            <h3>党群活动</h3>
+            <p>承载主题学习、党员活动、居民议事和基层治理服务。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">询</span>
+            <h3>便民咨询</h3>
+            <p>整合咨询接待、暖心驿站、应急物资和到访指引。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">文</span>
+            <h3>文化活动</h3>
+            <p>组织公益课堂、阅读沙龙、书画体验和手作活动。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">享</span>
+            <h3>居民共享空间</h3>
+            <p>开放共享茶室、阅读空间、活动厅和邻里创作坊。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="spaces" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">空间介绍</p>
+          <h2>开放共享的社区功能空间</h2>
+          <p>居民可根据活动类型选择合适空间，部分空间需提前预约并等待工作人员确认。</p>
+        </div>
+        <div class="card-grid space-grid" id="spaceGrid">
+          <article class="info-card" data-title="大讲堂" data-detail="适合公益课堂、培训讲座、创业沙龙、成果展示等集中活动，可提前预约。">
+            <div class="card-topline">
+              <h3>大讲堂</h3>
+              <span class="tag tag-yes">可预约</span>
+            </div>
+            <p>用于讲座、培训、居民学习和青年创业沙龙，配套集中活动场景。</p>
+            <a class="link-button" href="space-detail.html?space=lecture-hall">查看详情</a>
+          </article>
+          <article class="info-card" data-title="邻里创作坊" data-detail="主要用于书法、绘画、文创展示和居民文化体验，可提前预约。">
+            <div class="card-topline">
+              <h3>邻里创作坊</h3>
+              <span class="tag tag-yes">可预约</span>
+            </div>
+            <p>面向居民开放的书画创作和文化体验空间，适合小型兴趣课程。</p>
+            <a class="link-button" href="space-detail.html?space=creation-room">查看详情</a>
+          </article>
+          <article class="info-card" data-title="种子工作室" data-detail="用于青年创业指导、文创孵化、资源对接和手作课程，按活动安排开放。">
+            <div class="card-topline">
+              <h3>种子工作室</h3>
+              <span class="tag tag-yes">可预约</span>
+            </div>
+            <p>支持青年创业、技能培训、文创产品孵化和小型交流活动。</p>
+            <a class="link-button" href="space-detail.html?space=seed-studio">查看详情</a>
+          </article>
+          <article class="info-card" data-title="共享活动厅" data-detail="适合居民议事、社区小组活动、志愿服务培训等公共活动。">
+            <div class="card-topline">
+              <h3>共享活动厅</h3>
+              <span class="tag tag-yes">可预约</span>
+            </div>
+            <p>社区公共活动的灵活空间，可承载居民议事和小型集体活动。</p>
+            <a class="link-button" href="space-detail.html?space=activity-hall">查看详情</a>
+          </article>
+          <article class="info-card" data-title="共享阅读空间" data-detail="提供阅读、自习、亲子阅读和读书会活动场景，可提前预约团体活动。">
+            <div class="card-topline">
+              <h3>共享阅读空间</h3>
+              <span class="tag tag-yes">可预约</span>
+            </div>
+            <p>服务中青年、青少年和亲子阅读需求，提供安静学习环境。</p>
+            <a class="link-button" href="space-detail.html?space=reading-room">查看详情</a>
+          </article>
+          <article class="info-card" data-title="共享茶室" data-detail="适合居民茶话会、商户议事、项目洽谈和小型交流，需提前预约。">
+            <div class="card-topline">
+              <h3>共享茶室</h3>
+              <span class="tag tag-yes">可预约</span>
+            </div>
+            <p>用于邻里协商、青年团队洽谈和居民茶话会，营造轻松交流氛围。</p>
+            <a class="link-button" href="space-detail.html?space=tea-room">查看详情</a>
+          </article>
+          <article class="info-card" data-title="24小时暖心驿站" data-detail="提供微波炉、伞具等应急便民物资，面向居民全天候开放，不作为普通预约空间。">
+            <div class="card-topline">
+              <h3>24小时暖心驿站</h3>
+              <span class="tag tag-no">不可预约</span>
+            </div>
+            <p>提供全天候便民服务与应急物资，满足居民临时休息和应急需求。</p>
+            <a class="link-button" href="space-detail.html?space=warm-station">查看详情</a>
+          </article>
+          <article class="info-card" data-title="休闲互动区" data-detail="公共休息、邻里交流和短暂停留区域，优先保障开放使用，不接受单独预约。">
+            <div class="card-topline">
+              <h3>休闲互动区</h3>
+              <span class="tag tag-no">不可预约</span>
+            </div>
+            <p>面向居民开放的日常交流休憩空间，提升到访体验。</p>
+            <a class="link-button" href="space-detail.html?space=leisure-area">查看详情</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">活动展示</p>
+          <h2>近期社区活动</h2>
+          <p>以下为示例活动信息，实际活动时间和名额以后续公告为准。</p>
+        </div>
+        <div class="card-grid activity-grid">
+          <article class="activity-card">
+            <h3>公益课堂</h3>
+            <dl>
+              <div><dt>时间</dt><dd>每周三 15:00-16:30</dd></div>
+              <div><dt>地点</dt><dd>大讲堂</dd></div>
+              <div><dt>人数</dt><dd>30人</dd></div>
+            </dl>
+            <button class="btn btn-small btn-primary open-modal" type="button" data-type="活动报名" data-item="公益课堂">报名</button>
+          </article>
+          <article class="activity-card">
+            <h3>亲子阅读活动</h3>
+            <dl>
+              <div><dt>时间</dt><dd>周六 10:00-11:30</dd></div>
+              <div><dt>地点</dt><dd>共享阅读空间</dd></div>
+              <div><dt>人数</dt><dd>20组家庭</dd></div>
+            </dl>
+            <button class="btn btn-small btn-primary open-modal" type="button" data-type="活动报名" data-item="亲子阅读活动">报名</button>
+          </article>
+          <article class="activity-card">
+            <h3>健康义诊</h3>
+            <dl>
+              <div><dt>时间</dt><dd>每月第二周周五</dd></div>
+              <div><dt>地点</dt><dd>共享活动厅</dd></div>
+              <div><dt>人数</dt><dd>50人</dd></div>
+            </dl>
+            <button class="btn btn-small btn-primary open-modal" type="button" data-type="活动报名" data-item="健康义诊">报名</button>
+          </article>
+          <article class="activity-card">
+            <h3>书法兴趣课</h3>
+            <dl>
+              <div><dt>时间</dt><dd>周四 19:00-20:30</dd></div>
+              <div><dt>地点</dt><dd>邻里创作坊</dd></div>
+              <div><dt>人数</dt><dd>16人</dd></div>
+            </dl>
+            <button class="btn btn-small btn-primary open-modal" type="button" data-type="活动报名" data-item="书法兴趣课">报名</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">预约服务</p>
+          <h2>请选择预约类型</h2>
+          <p>提交信息后，工作人员将根据空间使用情况和活动安排尽快联系确认。</p>
+        </div>
+        <div class="booking-entry">
+          <article>
+            <h3>空间预约</h3>
+            <p>适用于共享茶室、大讲堂、邻里创作坊、共享阅读空间等公共空间预约。</p>
+            <button class="btn btn-primary open-modal" type="button" data-type="空间预约" data-item="共享空间预约">进入预约</button>
+          </article>
+          <article>
+            <h3>活动报名</h3>
+            <p>适用于公益课堂、亲子阅读、健康义诊、书法兴趣课等活动报名。</p>
+            <button class="btn btn-secondary open-modal" type="button" data-type="活动报名" data-item="社区活动报名">进入报名</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">联系我们</p>
+          <h2>欢迎居民到访咨询</h2>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-list">
+            <p><strong>地址：</strong>东门历史文化街区东大路147号</p>
+            <p><strong>服务时间：</strong>政务服务 8:00-18:00；暖心驿站 24小时开放</p>
+            <p><strong>联系电话：</strong>0598-0000000</p>
+            <p><strong>温馨提示：</strong>场地预约和活动报名以工作人员电话确认为准。</p>
+          </div>
+          <div class="map-placeholder" aria-label="地图占位区域">
+            <span>地图占位区域</span>
+            <small>后续可替换为真实地图或导航组件</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 东门街道社区服务中心 · 社区展示与预约服务平台</p>
+  </footer>
+
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="关闭弹窗" data-close-modal>×</button>
+      <h2 id="modalTitle">预约服务</h2>
+      <p id="modalDesc">请填写以下信息，工作人员将尽快与您联系。</p>
+      <form id="bookingForm" novalidate>
+        <div class="form-row">
+          <label for="userName">姓名 <span>*</span></label>
+          <input id="userName" name="userName" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-row">
+          <label for="phone">手机号 <span>*</span></label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="请输入11位手机号" required>
+        </div>
+        <div class="form-row">
+          <label for="project">预约/报名项目 <span>*</span></label>
+          <input id="project" name="project" type="text" required>
+        </div>
+        <div class="form-row">
+          <label for="date">日期 <span>*</span></label>
+          <input id="date" name="date" type="date" required>
+        </div>
+        <div class="form-row">
+          <label for="timeSlot">时间段 <span>*</span></label>
+          <select id="timeSlot" name="timeSlot" required>
+            <option value="">请选择时间段</option>
+            <option>上午 09:00-12:00</option>
+            <option>下午 14:00-18:00</option>
+            <option>晚上 19:00-21:00</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="remark">备注</label>
+          <textarea id="remark" name="remark" rows="4" placeholder="可填写人数、用途或其他说明"></textarea>
+        </div>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+        <button class="btn btn-primary btn-submit" type="submit">提交信息</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
